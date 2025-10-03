@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "Customer" ALTER COLUMN "totalPoints" SET DEFAULT 0,
+ALTER COLUMN "totalPoints" SET DATA TYPE DOUBLE PRECISION;
